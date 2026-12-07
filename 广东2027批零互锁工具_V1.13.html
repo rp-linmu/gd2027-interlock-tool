@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>广东2027批零互锁工具 V1.12</title>
+<title>广东2027批零互锁工具 V1.13</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 /* 广东2027批零互锁交易工作台 V1.0 —— 桌面端交易工作台样式
@@ -233,7 +233,7 @@ main{max-width:1850px;padding:10px 16px 24px}
 </head>
 <body>
 <header id="topbar">
-  <div class="brand">广东电力市场2027 · 全年分月批零互锁逐轮交易工作台<small>V1.12</small></div>
+  <div class="brand">广东电力市场2027 · 全年分月批零互锁逐轮交易工作台<small>V1.13</small></div>
   <div class="actions">
     <button data-action="new-project">新建项目</button>
     <button data-action="open-json">打开项目(JSON)</button>
@@ -322,7 +322,7 @@ t.sheetStubs=true}if(t.type=="array"){t.type="binary";var a=xk(e,t);t.type="arra
   var VARIETY_KEYS = VARIETIES.map(function (v) { return v.key; });
 
   return {
-    VERSION: '1.12.0',
+    VERSION: '1.13.0',
     SCHEMA_VERSION: 2,
     MONTH_NAMES: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
     DEFAULT_CURVE_PCT: DEFAULT_CURVE_PCT,
@@ -4426,7 +4426,7 @@ t.sheetStubs=true}if(t.type=="array"){t.type="binary";var a=xk(e,t);t.type="arra
       ['AAA3', 'AAA', 'AA', 'A'].map(function (k) {
         return '<option value="' + k + '"' + (pp.credit === k ? ' selected' : '') + '>' + RATE_NAME[k] + '</option>';
       }).join('') + '</select>' +
-      '<span style="font-weight:normal;color:#5f6b76">依据：履约风险管理实施细则（L＝保函×30元/MWh×(1＋优惠)）</span>';
+      '<span style="font-weight:normal;color:#5f6b76">依据：履约风险管理实施细则（L＝保函÷30元/MWh×(1＋优惠)）</span>';
     box.appendChild(lc);
     var lg = document.createElement('label');
     lg.style.cssText = st;
